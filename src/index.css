@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #fdfbf7;
+    color: #2d2d2d;
+    font-family: 'Patrick Hand', cursive;
+    background-image: radial-gradient(#e5e0d8 1.2px, transparent 1.2px);
+    background-size: 24px 24px;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Kalam', cursive;
+    font-weight: 700;
+  }
+}
+
+/* Ruban adhésif translucide en haut des cartes */
+.sketch-tape {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-2deg);
+  width: 96px;
+  height: 24px;
+  background-color: rgba(229, 224, 216, 0.85);
+  border-left: 2px dashed rgba(45, 45, 45, 0.25);
+  border-right: 2px dashed rgba(45, 45, 45, 0.25);
+  z-index: 20;
+  pointer-events: none;
+}
+
+/* Punaise rouge en haut des cartes */
+.sketch-tack {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background-color: #ff4d4d;
+  border: 2.5px solid #2d2d2d;
+  box-shadow: 2px 2px 0px 0px #2d2d2d;
+  z-index: 20;
+  pointer-events: none;
+}
+
+/* Boutons wobbly interactifs */
+.btn-sketch {
+  background-color: #ffffff;
+  color: #2d2d2d;
+  border: 3px solid #2d2d2d;
+  box-shadow: 4px 4px 0px 0px #2d2d2d;
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.12s ease, color 0.12s ease;
+}
+
+.btn-sketch:hover {
+  background-color: #ff4d4d;
+  color: #ffffff;
+  box-shadow: 2px 2px 0px 0px #2d2d2d;
+  transform: translate(2px, 2px);
+}
+
+.btn-sketch:active {
+  box-shadow: 0px 0px 0px 0px #2d2d2d;
+  transform: translate(4px, 4px);
+}
+
+.btn-sketch-secondary {
+  background-color: #e5e0d8;
+  color: #2d2d2d;
+  border: 3px solid #2d2d2d;
+  box-shadow: 4px 4px 0px 0px #2d2d2d;
+  border-radius: 225px 15px 255px 15px / 15px 255px 15px 225px;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.12s ease, color 0.12s ease;
+}
+
+.btn-sketch-secondary:hover {
+  background-color: #2d5da1;
+  color: #ffffff;
+  box-shadow: 2px 2px 0px 0px #2d2d2d;
+  transform: translate(2px, 2px);
+}
+
+.btn-sketch-secondary:active {
+  box-shadow: 0px 0px 0px 0px #2d2d2d;
+  transform: translate(4px, 4px);
+}
