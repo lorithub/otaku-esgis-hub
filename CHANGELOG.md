@@ -1,0 +1,1 @@
+- `2026-09-02` : documentss: mise à jour de la documentation technique et du README
