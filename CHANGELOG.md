@@ -3,3 +3,4 @@
 - `2026-09-02` : style: amélioration de la mise en page et du rendu responsive
 - `2026-09-03` : documentss: ajout des notes d'architecture et d'installation
 - `2026-09-03` : documentss: mise à jour de la documentation technique et du README
+- `2026-09-03` : changement: nettoyage du code et découpage des fonctions
