@@ -8,3 +8,4 @@
 - `2026-09-03` : feat: amélioration de la structure des données et des modèles
 - `2026-09-04` : feat: intégration des composants d'interface utilisateur
 - `2026-09-04` : style: harmonisation des couleurs et de la typographie
+- `2026-09-04` : style: harmonisation des couleurs et de la typographie
