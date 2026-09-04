@@ -6,3 +6,4 @@
 - `2026-09-03` : changement: nettoyage du code et découpage des fonctions
 - `2026-09-03` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-09-03` : feat: amélioration de la structure des données et des modèles
+- `2026-09-04` : feat: intégration des composants d'interface utilisateur
