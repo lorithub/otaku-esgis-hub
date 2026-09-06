@@ -9,3 +9,4 @@
 - `2026-09-04` : feat: intégration des composants d'interface utilisateur
 - `2026-09-04` : style: harmonisation des couleurs et de la typographie
 - `2026-09-04` : style: harmonisation des couleurs et de la typographie
+- `2026-09-06` : style: amélioration de la mise en page et du rendu responsive
