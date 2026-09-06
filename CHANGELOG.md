@@ -10,3 +10,4 @@
 - `2026-09-04` : style: harmonisation des couleurs et de la typographie
 - `2026-09-04` : style: harmonisation des couleurs et de la typographie
 - `2026-09-06` : style: amélioration de la mise en page et du rendu responsive
+- `2026-09-06` : test: validation des cas limites et gestion des erreurs
