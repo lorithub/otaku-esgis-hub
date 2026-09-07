@@ -13,3 +13,4 @@
 - `2026-09-06` : test: validation des cas limites et gestion des erreurs
 - `2026-09-06` : changement: nettoyage du code et découpage des fonctions
 - `2026-09-06` : style: harmonisation des couleurs et de la typographie
+- `2026-09-07` : feat: intégration des composants d'interface utilisateur
