@@ -16,3 +16,4 @@
 - `2026-09-07` : feat: intégration des composants d'interface utilisateur
 - `2026-09-07` : changement: nettoyage du code et découpage des fonctions
 - `2026-09-07` : feat: amélioration de la structure des données et des modèles
+- `2026-09-07` : changement: nettoyage du code et découpage des fonctions
