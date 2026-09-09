@@ -20,3 +20,4 @@
 - `2026-09-07` : changement: nettoyage du code et découpage des fonctions
 - `2026-09-09` : style: harmonisation des couleurs et de la typographie
 - `2026-09-09` : style: amélioration de la mise en page et du rendu responsive
+- `2026-09-09` : documentss: mise à jour de la documentation technique et du README
