@@ -22,3 +22,4 @@
 - `2026-09-09` : style: amélioration de la mise en page et du rendu responsive
 - `2026-09-09` : documentss: mise à jour de la documentation technique et du README
 - `2026-09-10` : changement: optimisation de la logique métier et du routage
+- `2026-09-10` : test: ajout et vérification des scénarios de test
