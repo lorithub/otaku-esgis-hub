@@ -26,3 +26,4 @@
 - `2026-09-11` : feat: intégration des composants d'interface utilisateur
 - `2026-09-11` : documentss: mise à jour de la documentation technique et du README
 - `2026-09-11` : documentss: mise à jour de la documentation technique et du README
+- `2026-09-13` : test: validation des cas limites et gestion des erreurs
