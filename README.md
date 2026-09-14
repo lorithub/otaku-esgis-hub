@@ -31,3 +31,5 @@ src/
 │   ├── MembershipSection.jsx   # Pré-inscription, cotisation, rendu Canvas PNG & tunnel WhatsApp
 │   └── Footer.jsx              # Pied de page carnet et contacts du bureau
 └── App.jsx                     # Orchestration des états partagés entre sections
+### Responsive Mobile
+- Ajustement des marges et ombres hard-offset sur petits écrans.
