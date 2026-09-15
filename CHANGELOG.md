@@ -29,3 +29,4 @@
 - `2026-09-13` : test: validation des cas limites et gestion des erreurs
 - `2026-09-13` : changement: optimisation de la logique métier et du routage
 - `2026-09-13` : changement: ajustement de la validation des entrées
+- `2026-09-15` : documentss: mise à jour de la documentation technique et du README
