@@ -34,3 +34,4 @@
 - `2026-09-15` : documentss: mise à jour de la documentation technique et du README
 - `2026-09-15` : changement: ajustement de la validation des entrées
 - `2026-09-15` : test: ajout et vérification des scénarios de test
+- `2026-09-16` : style: harmonisation des couleurs et de la typographie
