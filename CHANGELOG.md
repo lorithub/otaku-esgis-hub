@@ -37,3 +37,4 @@
 - `2026-09-16` : style: harmonisation des couleurs et de la typographie
 - `2026-09-16` : changement: optimisation de la logique métier et du routage
 - `2026-09-17` : changement: ajustement de la validation des entrées
+- `2026-09-17` : feat: intégration des composants d'interface utilisateur
