@@ -42,3 +42,4 @@
 - `2026-09-18` : test: ajout et vérification des scénarios de test
 - `2026-09-18` : changement: nettoyage du code et découpage des fonctions
 - `2026-09-18` : feat: intégration des composants d'interface utilisateur
+- `2026-09-18` : style: harmonisation des couleurs et de la typographie
