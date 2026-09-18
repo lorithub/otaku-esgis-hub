@@ -41,3 +41,4 @@
 - `2026-09-17` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-09-18` : test: ajout et vérification des scénarios de test
 - `2026-09-18` : changement: nettoyage du code et découpage des fonctions
+- `2026-09-18` : feat: intégration des composants d'interface utilisateur
