@@ -39,3 +39,4 @@
 - `2026-09-17` : changement: ajustement de la validation des entrées
 - `2026-09-17` : feat: intégration des composants d'interface utilisateur
 - `2026-09-17` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
+- `2026-09-18` : test: ajout et vérification des scénarios de test
