@@ -49,3 +49,4 @@
 - `2026-09-19` : test: validation des cas limites et gestion des erreurs
 - `2026-09-21` : changement: nettoyage du code et découpage des fonctions
 - `2026-09-21` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
+- `2026-09-21` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
