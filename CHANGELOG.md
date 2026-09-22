@@ -53,3 +53,4 @@
 - `2026-09-22` : feat: amélioration de la structure des données et des modèles
 - `2026-09-22` : style: amélioration de la mise en page et du rendu responsive
 - `2026-09-22` : test: ajout et vérification des scénarios de test
+- `2026-09-22` : documentss: mise à jour de la documentation technique et du README
