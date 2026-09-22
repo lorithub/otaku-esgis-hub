@@ -51,3 +51,4 @@
 - `2026-09-21` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-09-21` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-09-22` : feat: amélioration de la structure des données et des modèles
+- `2026-09-22` : style: amélioration de la mise en page et du rendu responsive
