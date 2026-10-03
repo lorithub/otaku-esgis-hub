@@ -62,3 +62,4 @@
 - `2026-09-30` : changement: ajustement de la validation des entrées
 - `2026-09-30` : changement: ajustement de la validation des entrées
 - `2026-10-03` : changement: nettoyage du code et découpage des fonctions
+- `2026-10-03` : feat: intégration des composants d'interface utilisateur
