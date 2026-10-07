@@ -65,3 +65,4 @@
 - `2026-10-03` : feat: intégration des composants d'interface utilisateur
 - `2026-10-03` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-10-04` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
+- `2026-10-07` : test: ajout et vérification des scénarios de test
