@@ -80,3 +80,4 @@
 - `2026-10-22` : changement: ajustement de la validation des entrées
 - `2026-10-27` : changement: ajustement de la validation des entrées
 - `2026-10-27` : changement: ajustement de la validation des entrées
+- `2026-10-29` : test: ajout et vérification des scénarios de test
