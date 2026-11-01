@@ -85,3 +85,4 @@
 - `2026-10-31` : changement: ajustement de la validation des entrées
 - `2026-10-31` : changement: optimisation de la logique métier et du routage
 - `2026-10-31` : feat: intégration des composants d'interface utilisateur
+- `2026-11-01` : feat: intégration des composants d'interface utilisateur
