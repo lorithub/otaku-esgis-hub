@@ -87,3 +87,4 @@
 - `2026-10-31` : feat: intégration des composants d'interface utilisateur
 - `2026-11-01` : feat: intégration des composants d'interface utilisateur
 - `2026-11-01` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
+- `2026-11-02` : documentss: ajout des notes d'architecture et d'installation
