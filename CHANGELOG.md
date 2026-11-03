@@ -90,3 +90,4 @@
 - `2026-11-02` : documentss: ajout des notes d'architecture et d'installation
 - `2026-11-02` : feat: amélioration de la structure des données et des modèles
 - `2026-11-03` : feat: intégration des composants d'interface utilisateur
+- `2026-11-03` : style: amélioration de la mise en page et du rendu responsive
