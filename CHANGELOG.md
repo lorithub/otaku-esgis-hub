@@ -89,3 +89,4 @@
 - `2026-11-01` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-11-02` : documentss: ajout des notes d'architecture et d'installation
 - `2026-11-02` : feat: amélioration de la structure des données et des modèles
+- `2026-11-03` : feat: intégration des composants d'interface utilisateur
