@@ -96,3 +96,4 @@
 - `2026-11-04` : changement: optimisation de la logique métier et du routage
 - `2026-11-04` : documentss: mise à jour de la documentation technique et du README
 - `2026-11-04` : changement: optimisation de la logique métier et du routage
+- `2026-11-04` : documentss: mise à jour de la documentation technique et du README
