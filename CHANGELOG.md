@@ -101,3 +101,4 @@
 - `2026-11-05` : changement: optimisation de la logique métier et du routage
 - `2026-11-05` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-11-05` : test: validation des cas limites et gestion des erreurs
+- `2026-11-06` : feat: amélioration de la structure des données et des modèles
