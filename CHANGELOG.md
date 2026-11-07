@@ -107,3 +107,4 @@
 - `2026-11-06` : documentss: ajout des notes d'architecture et d'installation
 - `2026-11-07` : feat: intégration des composants d'interface utilisateur
 - `2026-11-07` : documentss: ajout des notes d'architecture et d'installation
+- `2026-11-07` : documentss: mise à jour de la documentation technique et du README
