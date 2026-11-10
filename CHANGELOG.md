@@ -113,3 +113,4 @@
 - `2026-11-08` : changement: ajustement de la validation des entrées
 - `2026-11-10` : documentss: ajout des notes d'architecture et d'installation
 - `2026-11-10` : test: ajout et vérification des scénarios de test
+- `2026-11-10` : style: amélioration de la mise en page et du rendu responsive
