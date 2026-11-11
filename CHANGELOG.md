@@ -119,3 +119,4 @@
 - `2026-11-11` : changement: ajustement de la validation des entrées
 - `2026-11-11` : documentss: ajout des notes d'architecture et d'installation
 - `2026-11-11` : changement: optimisation de la logique métier et du routage
+- `2026-11-11` : style: amélioration de la mise en page et du rendu responsive
