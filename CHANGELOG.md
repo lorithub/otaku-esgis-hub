@@ -117,3 +117,4 @@
 - `2026-11-10` : test: ajout et vérification des scénarios de test
 - `2026-11-11` : style: harmonisation des couleurs et de la typographie
 - `2026-11-11` : changement: ajustement de la validation des entrées
+- `2026-11-11` : documentss: ajout des notes d'architecture et d'installation
