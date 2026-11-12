@@ -121,3 +121,4 @@
 - `2026-11-11` : changement: optimisation de la logique métier et du routage
 - `2026-11-11` : style: amélioration de la mise en page et du rendu responsive
 - `2026-11-12` : feat: intégration des composants d'interface utilisateur
+- `2026-11-12` : documentss: ajout des notes d'architecture et d'installation
