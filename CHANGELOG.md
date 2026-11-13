@@ -125,3 +125,4 @@
 - `2026-11-13` : feat: intégration des composants d'interface utilisateur
 - `2026-11-13` : changement: ajustement de la validation des entrées
 - `2026-11-13` : changement: optimisation de la logique métier et du routage
+- `2026-11-13` : documentss: ajout des notes d'architecture et d'installation
