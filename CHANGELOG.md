@@ -123,3 +123,4 @@
 - `2026-11-12` : feat: intégration des composants d'interface utilisateur
 - `2026-11-12` : documentss: ajout des notes d'architecture et d'installation
 - `2026-11-13` : feat: intégration des composants d'interface utilisateur
+- `2026-11-13` : changement: ajustement de la validation des entrées
