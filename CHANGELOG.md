@@ -126,3 +126,4 @@
 - `2026-11-13` : changement: ajustement de la validation des entrées
 - `2026-11-13` : changement: optimisation de la logique métier et du routage
 - `2026-11-13` : documentss: ajout des notes d'architecture et d'installation
+- `2026-11-14` : changement: nettoyage du code et découpage des fonctions
