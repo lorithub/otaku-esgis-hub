@@ -128,3 +128,4 @@
 - `2026-11-13` : documentss: ajout des notes d'architecture et d'installation
 - `2026-11-14` : changement: nettoyage du code et découpage des fonctions
 - `2026-11-14` : feat: amélioration de la structure des données et des modèles
+- `2026-11-14` : changement: ajustement de la validation des entrées
