@@ -132,3 +132,4 @@
 - `2026-11-15` : changement: nettoyage du code et découpage des fonctions
 - `2026-11-15` : style: amélioration de la mise en page et du rendu responsive
 - `2026-11-15` : changement: ajustement de la validation des entrées
+- `2026-11-15` : feat: amélioration de la structure des données et des modèles
