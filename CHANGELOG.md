@@ -138,3 +138,4 @@
 - `2026-11-16` : style: amélioration de la mise en page et du rendu responsive
 - `2026-11-16` : test: ajout et vérification des scénarios de test
 - `2026-11-16` : style: harmonisation des couleurs et de la typographie
+- `2026-11-16` : test: validation des cas limites et gestion des erreurs
