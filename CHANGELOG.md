@@ -135,3 +135,4 @@
 - `2026-11-15` : feat: amélioration de la structure des données et des modèles
 - `2026-11-15` : changement: optimisation de la logique métier et du routage
 - `2026-11-16` : documentss: ajout des notes d'architecture et d'installation
+- `2026-11-16` : style: amélioration de la mise en page et du rendu responsive
