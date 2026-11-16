@@ -136,3 +136,4 @@
 - `2026-11-15` : changement: optimisation de la logique métier et du routage
 - `2026-11-16` : documentss: ajout des notes d'architecture et d'installation
 - `2026-11-16` : style: amélioration de la mise en page et du rendu responsive
+- `2026-11-16` : test: ajout et vérification des scénarios de test
