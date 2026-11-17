@@ -141,3 +141,4 @@
 - `2026-11-16` : test: validation des cas limites et gestion des erreurs
 - `2026-11-17` : style: amélioration de la mise en page et du rendu responsive
 - `2026-11-17` : style: harmonisation des couleurs et de la typographie
+- `2026-11-17` : feat: amélioration de la structure des données et des modèles
