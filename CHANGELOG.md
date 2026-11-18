@@ -145,3 +145,4 @@
 - `2026-11-17` : style: amélioration de la mise en page et du rendu responsive
 - `2026-11-18` : feat: amélioration de la structure des données et des modèles
 - `2026-11-18` : changement: optimisation de la logique métier et du routage
+- `2026-11-18` : feat: amélioration de la structure des données et des modèles
