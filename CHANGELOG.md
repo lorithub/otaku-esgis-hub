@@ -147,3 +147,4 @@
 - `2026-11-18` : changement: optimisation de la logique métier et du routage
 - `2026-11-18` : feat: amélioration de la structure des données et des modèles
 - `2026-11-18` : changement: optimisation de la logique métier et du routage
+- `2026-11-18` : changement: nettoyage du code et découpage des fonctions
