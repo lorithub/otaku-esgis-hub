@@ -153,3 +153,4 @@
 - `2026-11-19` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-11-19` : changement: nettoyage du code et découpage des fonctions
 - `2026-11-20` : style: harmonisation des couleurs et de la typographie
+- `2026-11-20` : style: harmonisation des couleurs et de la typographie
