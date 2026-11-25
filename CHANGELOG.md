@@ -166,3 +166,4 @@
 - `2026-11-23` : documentss: ajout des notes d'architecture et d'installation
 - `2026-11-24` : style: harmonisation des couleurs et de la typographie
 - `2026-11-24` : changement: nettoyage du code et découpage des fonctions
+- `2026-11-25` : test: validation des cas limites et gestion des erreurs
