@@ -168,3 +168,4 @@
 - `2026-11-24` : changement: nettoyage du code et découpage des fonctions
 - `2026-11-25` : test: validation des cas limites et gestion des erreurs
 - `2026-11-25` : documentss: mise à jour de la documentation technique et du README
+- `2026-11-25` : documentss: ajout des notes d'architecture et d'installation
