@@ -172,3 +172,4 @@
 - `2026-11-26` : changement: ajustement de la validation des entrées
 - `2026-11-26` : test: ajout et vérification des scénarios de test
 - `2026-11-26` : test: ajout et vérification des scénarios de test
+- `2026-11-26` : test: validation des cas limites et gestion des erreurs
