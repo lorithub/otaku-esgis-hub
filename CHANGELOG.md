@@ -175,3 +175,4 @@
 - `2026-11-26` : test: validation des cas limites et gestion des erreurs
 - `2026-11-27` : feat: amélioration de la structure des données et des modèles
 - `2026-11-27` : feat: intégration des composants d'interface utilisateur
+- `2026-11-27` : style: amélioration de la mise en page et du rendu responsive
