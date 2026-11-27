@@ -173,3 +173,4 @@
 - `2026-11-26` : test: ajout et vérification des scénarios de test
 - `2026-11-26` : test: ajout et vérification des scénarios de test
 - `2026-11-26` : test: validation des cas limites et gestion des erreurs
+- `2026-11-27` : feat: amélioration de la structure des données et des modèles
