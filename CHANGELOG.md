@@ -177,3 +177,4 @@
 - `2026-11-27` : feat: intégration des composants d'interface utilisateur
 - `2026-11-27` : style: amélioration de la mise en page et du rendu responsive
 - `2026-11-27` : test: validation des cas limites et gestion des erreurs
+- `2026-11-28` : changement: optimisation de la logique métier et du routage
